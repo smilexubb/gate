@@ -69,7 +69,6 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
-  
    "www.sage.com:443#SG 电信优选",
    "dianomi.com:443#SG 电信优选",
    "www.deepl.com:443#SG 电信优选",
